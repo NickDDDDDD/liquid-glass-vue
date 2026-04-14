@@ -1,0 +1,40 @@
+{
+  "name": "liquid-glass-vue",
+  "version": "1.0.0",
+  "description": "Apple's Liquid Glass effect for Vue 3",
+  "type": "module",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.es.js",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "vue",
+    "vue3",
+    "glass",
+    "effect",
+    "component",
+    "liquid-glass"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.5",
+    "@vue/test-utils": "^2.4.6",
+    "jpeg-js": "^0.4.4",
+    "jsdom": "^29.0.2",
+    "less": "^4.6.4",
+    "vite": "^8.0.4",
+    "vitest": "^4.1.4",
+    "vue": "^3.5.32"
+  }
+}

@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+<svg width="200" height="200">
+  <defs>
+    <filter id="test">
+      <feDisplacementMap in="SourceGraphic" in2="SourceGraphic" scale="10" x-channel-selector="R" y-channel-selector="B"/>
+    </filter>
+  </defs>
+  <rect width="100" height="100" fill="red" filter="url(#test)"/>
+</svg>
+<script>
+  const fe = document.querySelector('feDisplacementMap');
+  console.log('getAttribute x-channel-selector:', fe.getAttribute('x-channel-selector'));
+  console.log('getAttribute xChannelSelector:', fe.getAttribute('xChannelSelector'));
+  console.log('DOM property xChannelSelector:', fe.xChannelSelector);
+  console.log('DOM property yChannelSelector:', fe.yChannelSelector);
+  console.log('All attributes:', Array.from(fe.attributes).map(a => a.name + '=' + a.value).join(', '));
+</script>
+</body>
+</html>
